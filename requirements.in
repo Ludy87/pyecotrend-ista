@@ -38,6 +38,6 @@ tox==4.64.9
 # Optional dependencies: test
 pytest==9.1.1
 pytest-cov==7.1.0
-pytest-xdist==3.8.0
+pytest-xdist==3.9.0
 requests-mock[fixture]==1.12.1
 syrupy==6.1.1
