@@ -29,7 +29,7 @@ pymdown-extensions>=12.1
 pygments>=2.21.0
 python-dateutil==4.0.0
 pytz==2026.6
-regex==2026.9.29
+regex==2026.12.19
 watchdog==7.1.1
 
 # Optional dependencies: publish
