@@ -62,12 +62,12 @@ doc = [
   "pygments==2.21.0",
   "python-dateutil==4.0.0",
   "pytz==2026.6",
-  "tox==4.64.9",
+  "tox==4.71.1",
   "regex==2026.9.29",
   "watchdog==7.1.1"
 ]
 publish = [
-  "tox==4.64.9"
+  "tox==4.71.1"
 ]
 test = [
   "pytest==9.2.0",
@@ -75,7 +75,7 @@ test = [
   "pytest-xdist==3.9.0",
   "requests-mock[fixture]==1.12.1",
   "syrupy==7.0.4",
-  "tox==4.64.9"
+  "tox==4.71.1"
 ]
 
 [project.urls]
