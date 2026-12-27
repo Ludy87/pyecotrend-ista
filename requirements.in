@@ -42,6 +42,6 @@ tox==4.71.1
 coverage==7.17.3  # Match Home Assistant 2026.12.3 test requirements.
 pytest==9.2.0
 pytest-cov==7.1.0
-pytest-xdist==3.8.0
+pytest-xdist==3.9.0
 requests-mock[fixture]==1.12.1
 syrupy==7.0.2
