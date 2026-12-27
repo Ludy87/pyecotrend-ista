@@ -1,6 +1,8 @@
 # Main dependencies
 requests>=2
 dataclasses-json>=0.6
+# Keep the lock compatible with the Home Assistant 2026.12.3 runtime constraints.
+charset-normalizer==3.4.3
 
 # Optional dependencies: doc
 babel==2.18.0
@@ -10,34 +12,36 @@ gitpython==3.2.1
 htmlmin2==0.1.13
 jinja2==3.1.6
 jsmin==3.0.1
-markdown>=3.9
+markdown==3.11.4
 markdown-callouts>=0.4.0
 mdx-gh-links==0.4
 mkdocs>=1.6.1
-mkdocs-autorefs>=1.4.3
+mkdocs-autorefs==1.4.5
 mkdocs-click>=0.9.0
-mkdocs-git-authors-plugin>=0.10.0
+mkdocs-git-authors-plugin==1.1.0
 mkdocs-git-committers-plugin-2>=2.5.0
-mkdocs-git-revision-date-localized-plugin>=1.6.0
+mkdocs-git-revision-date-localized-plugin==1.8.0
 mkdocs-literate-nav>=0.6.3
-mkdocs-material>=9.7.6
+mkdocs-material==9.8.3
 mkdocs-material-extensions>=1.3.1
 mkdocs-minify-plugin>=0.8.0
-mkdocstrings[python]>=1.0.4
+mkdocstrings[python]==1.0.8
 paginate==0.5.7
-pymdown-extensions>=12.1
-pygments>=2.21.0
+pymdown-extensions==12.1; python_full_version < "3.11.5"
+pymdown-extensions==14.0.1; python_full_version >= "3.11.5"
+pygments==2.21.1
 python-dateutil==2.9.0.post0
-pytz==2026.5
-regex==2026.9.29
+pytz==2026.6
+regex==2026.12.19
 watchdog==6.0.0
 
 # Optional dependencies: publish
-tox==4.64.9
+tox==4.71.1
 
 # Optional dependencies: test
-pytest==9.1.1
+coverage==7.17.3  # Match Home Assistant 2026.12.3 test requirements.
+pytest==9.2.0
 pytest-cov==7.1.0
 pytest-xdist==3.8.0
 requests-mock[fixture]==1.12.1
-syrupy==6.1.1
+syrupy==7.0.2
