@@ -2,7 +2,7 @@
 requests>=2
 dataclasses-json>=0.6
 # Keep the lock compatible with the Home Assistant 2026.12.3 runtime constraints.
-charset-normalizer==3.4.3
+charset-normalizer==3.5.3
 
 # Optional dependencies: doc
 babel==2.18.0
