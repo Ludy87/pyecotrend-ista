@@ -25,7 +25,7 @@ jobs:
             tox_env: "py312"
           - python_version: "3.13"
             tox_env: "py313"
-          - python_version: "3.14"
+          - python_version: "3.14.10"
             tox_env: "py314"
 
     steps:
