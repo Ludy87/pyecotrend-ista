@@ -4,13 +4,12 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 
-from dataclasses_json import DataClassJsonMixin, dataclass_json
+from ._serialization import JsonDataclass
 
 
 # pylint: disable=invalid-name
-@dataclass_json
 @dataclass
-class AverageConsumption(DataClassJsonMixin):  # numpydoc ignore=ES01,EX01
+class AverageConsumption(JsonDataclass):  # numpydoc ignore=ES01,EX01
     """Represents average consumption data.
 
     Attributes
@@ -60,9 +59,8 @@ class AverageConsumption(DataClassJsonMixin):  # numpydoc ignore=ES01,EX01
         self.replace_point()
 
 
-@dataclass_json
 @dataclass
-class ComparedConsumption(DataClassJsonMixin):  # numpydoc ignore=ES01,EX01
+class ComparedConsumption(JsonDataclass):  # numpydoc ignore=ES01,EX01
     """
     Represents compared consumption data.
 
@@ -101,9 +99,8 @@ class ComparedConsumption(DataClassJsonMixin):  # numpydoc ignore=ES01,EX01
         self.replace_point()
 
 
-@dataclass_json
 @dataclass
-class Consumption(DataClassJsonMixin):  # numpydoc ignore=ES01,EX01,PR02
+class Consumption(JsonDataclass):  # numpydoc ignore=ES01,EX01,PR02
     """Data class representing consumption.
 
     Parameters
@@ -151,9 +148,8 @@ class Consumption(DataClassJsonMixin):  # numpydoc ignore=ES01,EX01,PR02
         self.replace_point()
 
 
-@dataclass_json
 @dataclass
-class Cost(DataClassJsonMixin):  # numpydoc ignore=ES01,EX01
+class Cost(JsonDataclass):  # numpydoc ignore=ES01,EX01
     """Data class representing cost information.
 
     Attributes
@@ -177,9 +173,8 @@ class Cost(DataClassJsonMixin):  # numpydoc ignore=ES01,EX01
     comparedCost: ComparedConsumption | None  # noqa: N815
 
 
-@dataclass_json
 @dataclass
-class Date(DataClassJsonMixin):  # numpydoc ignore=ES01,EX01
+class Date(JsonDataclass):  # numpydoc ignore=ES01,EX01
     """Data class representing a date with month and year.
 
     Attributes
@@ -194,9 +189,8 @@ class Date(DataClassJsonMixin):  # numpydoc ignore=ES01,EX01
     year: int
 
 
-@dataclass_json
 @dataclass
-class LastValue(DataClassJsonMixin):  # numpydoc ignore=ES01,EX01
+class LastValue(JsonDataclass):  # numpydoc ignore=ES01,EX01
     """Data class representing last values.
 
     Attributes
@@ -229,9 +223,8 @@ class LastValue(DataClassJsonMixin):  # numpydoc ignore=ES01,EX01
     h: str | None = None
 
 
-@dataclass_json
 @dataclass
-class LastCustomValue(DataClassJsonMixin):  # numpydoc ignore=ES01,EX01
+class LastCustomValue(JsonDataclass):  # numpydoc ignore=ES01,EX01
     """Data class representing last custom values.
 
     Attributes
@@ -264,9 +257,8 @@ class LastCustomValue(DataClassJsonMixin):  # numpydoc ignore=ES01,EX01
     h: str | None = None
 
 
-@dataclass_json
 @dataclass
-class LastCosts(DataClassJsonMixin):  # numpydoc ignore=ES01,EX01
+class LastCosts(JsonDataclass):  # numpydoc ignore=ES01,EX01
     """Data class representing last costs.
 
     Attributes
@@ -293,9 +285,8 @@ class LastCosts(DataClassJsonMixin):  # numpydoc ignore=ES01,EX01
     unit: str | None = None
 
 
-@dataclass_json
 @dataclass
-class CombinedData(DataClassJsonMixin):  # numpydoc ignore=ES01,EX01
+class CombinedData(JsonDataclass):  # numpydoc ignore=ES01,EX01
     """Data class representing combined data.
 
     Attributes
@@ -313,9 +304,8 @@ class CombinedData(DataClassJsonMixin):  # numpydoc ignore=ES01,EX01
     costs: list[Cost]
 
 
-@dataclass_json
 @dataclass
-class TotalAdditionalValues(DataClassJsonMixin):  # numpydoc ignore=ES01,EX01
+class TotalAdditionalValues(JsonDataclass):  # numpydoc ignore=ES01,EX01
     """Data class for representing total additional values.
 
     Attributes
@@ -342,9 +332,8 @@ class TotalAdditionalValues(DataClassJsonMixin):  # numpydoc ignore=ES01,EX01
     h: str | None = None
 
 
-@dataclass_json
 @dataclass
-class TotalAdditionalCustomValues(DataClassJsonMixin):  # numpydoc ignore=ES01,EX01
+class TotalAdditionalCustomValues(JsonDataclass):  # numpydoc ignore=ES01,EX01
     """Data class for representing total additional custom values.
 
     Attributes
@@ -371,9 +360,8 @@ class TotalAdditionalCustomValues(DataClassJsonMixin):  # numpydoc ignore=ES01,E
     h: str | None = None
 
 
-@dataclass_json
 @dataclass
-class SumByYear(DataClassJsonMixin):  # numpydoc ignore=ES01,EX01
+class SumByYear(JsonDataclass):  # numpydoc ignore=ES01,EX01
     """Data class for representing the sum of values grouped by year.
 
     Attributes
@@ -400,9 +388,8 @@ class SumByYear(DataClassJsonMixin):  # numpydoc ignore=ES01,EX01
     h: str | None = None
 
 
-@dataclass_json
 @dataclass
-class CustomRaw(DataClassJsonMixin):  # numpydoc ignore=ES01,EX01
+class CustomRaw(JsonDataclass):  # numpydoc ignore=ES01,EX01
     """Data class for representing custom raw data.
 
     Attributes

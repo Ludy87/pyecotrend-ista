@@ -27,6 +27,8 @@ jobs:
             tox_env: "py313"
           - python_version: "3.14.10"
             tox_env: "py314"
+          - python_version: "3.15"
+            tox_env: "py315"
 
     steps:
       - name: Harden Runner

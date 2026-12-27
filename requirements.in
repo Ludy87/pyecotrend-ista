@@ -1,6 +1,5 @@
 # Main dependencies
 requests>=2
-dataclasses-json>=0.6
 # Keep the lock compatible with the Home Assistant 2026.12.3 runtime constraints.
 charset-normalizer==3.4.3
 
@@ -33,6 +32,7 @@ pygments==2.21.1
 python-dateutil==2.9.0.post0
 pytz==2026.6
 regex==2026.12.19
+tzdata==2026.6; sys_platform == "win32"
 watchdog==6.0.0
 
 # Optional dependencies: publish
