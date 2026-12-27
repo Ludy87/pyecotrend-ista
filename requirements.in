@@ -32,7 +32,7 @@ pymdown-extensions==14.0.1; python_full_version >= "3.11.5"
 pygments==2.21.1
 python-dateutil==2.9.0.post0
 pytz==2026.6
-regex==2026.12.19
+regex==2026.12.23
 watchdog==6.0.0
 
 # Optional dependencies: publish
