@@ -5,7 +5,7 @@ dataclasses-json>=0.6
 charset-normalizer==3.4.3
 
 # Optional dependencies: doc
-babel==2.18.0
+babel==2.19.0
 csscompressor==0.9.5
 ghp-import==2.1.0
 gitpython==3.2.1
