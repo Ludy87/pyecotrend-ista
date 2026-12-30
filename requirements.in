@@ -39,7 +39,7 @@ watchdog==6.0.0
 tox==4.71.1
 
 # Optional dependencies: test
-coverage==7.17.3  # Match Home Assistant 2026.12.3 test requirements.
+coverage==7.18.1  # Match Home Assistant 2026.12.3 test requirements.
 pytest==9.2.0
 pytest-cov==7.1.0
 pytest-xdist==3.8.0
